@@ -10,7 +10,7 @@ try
     Console.WriteLine("Pulsa Enter para reproducir el sonido 1.");
     Console.ReadLine();
     var r = await soundpad.PlaySound(1, true, true).WaitAsync(timeout.Token);
-    Console.WriteLine(r.IsSuccessful ? "Orden enviada." : "Error: " + r.ErrorMessage);
+    Console.WriteLine(r.IsSuccessful ? "Orden enviada." : "Soundpad rechazo la orden.");
 }
 catch (Exception e)
 {
